@@ -1,0 +1,28 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# YOLO Training Results
+runs/
+
+# Dataset
+Dataset for the Detection of Helmet Use in Motorcycle Drivers/
+Indonesian License Plate Recognition Dataset/
+master_traffic_violation_dataset/
+
+# Video
+*.mp4
+
+# Model Weights (opsional)
+# *.pt
+
+# Environment
+.env
+
+# Log
+*.log
